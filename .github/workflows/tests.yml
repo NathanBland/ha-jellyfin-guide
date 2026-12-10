@@ -1,0 +1,26 @@
+name: Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    name: Lint and Home Assistant tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+      - run: >-
+          pip install "pytest-homeassistant-custom-component==0.13.375"
+          hassil home-assistant-intents gazetteer-matcher "ruff>=0.12"
+      - run: ruff check .
+      - run: ruff format --check .
+      - run: pytest -p no:cacheprovider

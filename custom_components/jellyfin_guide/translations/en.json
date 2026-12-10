@@ -1,0 +1,76 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to Jellyfin",
+        "description": "Enter the Jellyfin server URL and an API key. The integration only reads the Live TV guide.",
+        "data": {
+          "url": "Jellyfin URL",
+          "api_key": "API key"
+        },
+        "data_description": {
+          "url": "The address Home Assistant uses to reach Jellyfin, including the scheme and port (Jellyfin uses port 8096 by default).",
+          "api_key": "Create one in the Jellyfin dashboard under API Keys."
+        }
+      },
+      "teams": {
+        "title": "Teams and channels",
+        "description": "Pick the TeamTracker sensors to follow and describe your local channels. Everything here can be changed later in the options.",
+        "data": {
+          "teams": "TeamTracker sensors",
+          "preferred_channels": "Preferred channels",
+          "network_aliases": "Network aliases"
+        },
+        "data_description": {
+          "teams": "Each sensor gets a sensor named jellyfin_next_channel plus the team sensor name. You can add them later in the options.",
+          "preferred_channels": "Comma-separated channel names or call signs that usually carry your teams, for example \"Metro Sports, KXYZ\". A program on one of them scores higher.",
+          "network_aliases": "Map a national network to your local channel, for example \"CBS=KXYZ, NBC=KABC\", so a game TeamTracker lists on CBS is found on your CBS affiliate."
+        }
+      },
+      "reconfigure": {
+        "title": "Change the Jellyfin connection",
+        "description": "Update the URL or API key. It must be the same Jellyfin server.",
+        "data": {
+          "url": "Jellyfin URL",
+          "api_key": "API key"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Update the Jellyfin API key",
+        "description": "Jellyfin refused the API key. Enter a new API key.",
+        "data": {
+          "api_key": "API key"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Cannot connect to Jellyfin.",
+      "invalid_auth": "Jellyfin refused the API key.",
+      "unknown": "Unexpected error."
+    },
+    "abort": {
+      "already_configured": "This Jellyfin server is already configured.",
+      "reauth_successful": "The API key is updated.",
+      "reconfigure_successful": "The Jellyfin connection is updated.",
+      "wrong_server": "That URL points to a different Jellyfin server. Add it as a new integration instead."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Jellyfin Guide options",
+        "description": "Change the TeamTracker sensors and your local channels.",
+        "data": {
+          "teams": "TeamTracker sensors",
+          "preferred_channels": "Preferred channels",
+          "network_aliases": "Network aliases"
+        },
+        "data_description": {
+          "teams": "Each sensor gets a sensor named jellyfin_next_channel plus the team sensor name. You can add them later in the options.",
+          "preferred_channels": "Comma-separated channel names or call signs that usually carry your teams, for example \"Metro Sports, KXYZ\". A program on one of them scores higher.",
+          "network_aliases": "Map a national network to your local channel, for example \"CBS=KXYZ, NBC=KABC\", so a game TeamTracker lists on CBS is found on your CBS affiliate."
+        }
+      }
+    }
+  }
+}
