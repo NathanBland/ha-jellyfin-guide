@@ -1,0 +1,8 @@
+repos:
+  - repo: local
+    hooks:
+      - id: check-sanitized
+        name: Check for setup-specific values
+        entry: python3 scripts/check_sanitized.py
+        language: system
+        pass_filenames: true

@@ -1,0 +1,91 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to Jellyfin",
+        "description": "Enter the Jellyfin server URL and an API key. The integration only reads the Live TV guide.",
+        "data": {
+          "url": "Jellyfin URL",
+          "api_key": "API key"
+        },
+        "data_description": {
+          "url": "The address Home Assistant uses to reach Jellyfin, including the scheme and port (Jellyfin uses port 8096 by default).",
+          "api_key": "Create one in the Jellyfin dashboard under API Keys."
+        }
+      },
+      "teams": {
+        "title": "Teams and channels",
+        "description": "Pick the TeamTracker sensors to follow. Channels and local stations come from the built-in team map, so the other fields are optional. You can change all of this later under Configure.",
+        "data": {
+          "teams": "TeamTracker sensors",
+          "home_market": "Home market",
+          "preferred_channels": "Additional channels (optional)",
+          "network_aliases": "Additional network aliases (optional)",
+          "channel_names": "Channel name overrides (optional)"
+        },
+        "data_description": {
+          "teams": "The TeamTracker sensors to follow. Each gets a sensor named jellyfin_next_channel plus the team sensor name.",
+          "home_market": "Whose local CBS, NBC, ABC, FOX and CW stations to use. Keep \"Each team's own market\" unless you watch from another city.",
+          "preferred_channels": "Leave empty in most cases: the built-in team map already knows each team's regional and local channels. Add comma-separated channel names or call signs, for example \"Metro Sports, KXYZ\", only for a channel the map misses.",
+          "network_aliases": "Leave empty in most cases: the built-in team map already knows your market's CBS, NBC, ABC, FOX and CW stations. Enter \"CBS=KXYZ\" only to add a network or replace the map's station for it.",
+          "channel_names": "Leave empty in most cases: sensors already show a clean name, such as \"Metro Sports\" for \"USA: METRO SPORTS [720p]\". To pick your own, enter one \"channel=Display name\" per line, using the channel's full guide name or its Jellyfin channel id."
+        }
+      },
+      "reconfigure": {
+        "title": "Change the Jellyfin connection",
+        "description": "Update the URL or API key. It must be the same Jellyfin server.",
+        "data": {
+          "url": "Jellyfin URL",
+          "api_key": "API key"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Update the Jellyfin API key",
+        "description": "Jellyfin refused the API key. Enter a new API key.",
+        "data": {
+          "api_key": "API key"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Cannot connect to Jellyfin.",
+      "invalid_auth": "Jellyfin refused the API key.",
+      "unknown": "Unexpected error."
+    },
+    "abort": {
+      "already_configured": "This Jellyfin server is already configured.",
+      "reauth_successful": "The API key is updated.",
+      "reconfigure_successful": "The Jellyfin connection is updated.",
+      "wrong_server": "That URL points to a different Jellyfin server. Add it as a new integration instead."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Jellyfin Guide options",
+        "description": "Change the TeamTracker sensors and the home market. Channels and local stations come from the built-in team map; the additional fields are only for anything it misses.",
+        "data": {
+          "teams": "TeamTracker sensors",
+          "home_market": "Home market",
+          "preferred_channels": "Additional channels (optional)",
+          "network_aliases": "Additional network aliases (optional)",
+          "channel_names": "Channel name overrides (optional)"
+        },
+        "data_description": {
+          "teams": "The TeamTracker sensors to follow. Each gets a sensor named jellyfin_next_channel plus the team sensor name.",
+          "home_market": "Whose local CBS, NBC, ABC, FOX and CW stations to use. Keep \"Each team's own market\" unless you watch from another city.",
+          "preferred_channels": "Leave empty in most cases: the built-in team map already knows each team's regional and local channels. Add comma-separated channel names or call signs, for example \"Metro Sports, KXYZ\", only for a channel the map misses.",
+          "network_aliases": "Leave empty in most cases: the built-in team map already knows your market's CBS, NBC, ABC, FOX and CW stations. Enter \"CBS=KXYZ\" only to add a network or replace the map's station for it.",
+          "channel_names": "Leave empty in most cases: sensors already show a clean name, such as \"Metro Sports\" for \"USA: METRO SPORTS [720p]\". To pick your own, enter one \"channel=Display name\" per line, using the channel's full guide name or its Jellyfin channel id."
+        }
+      }
+    }
+  },
+  "selector": {
+    "home_market": {
+      "options": {
+        "team_market": "Each team's own market"
+      }
+    }
+  }
+}

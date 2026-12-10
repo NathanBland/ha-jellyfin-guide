@@ -1,0 +1,8 @@
+# gitleaks (secret scan in CI). Default rules, plus the lint's own made-up
+# fixtures, which look like tokens on purpose.
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Made-up fixtures for scripts/check_sanitized.py"
+paths = ['''tests/test_sanitized\.py''']

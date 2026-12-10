@@ -1,0 +1,2424 @@
+{
+  "as_of": "2026-12-10",
+  "schema": 1,
+  "sources": {
+    "wikipedia_cbs_affiliates": {
+      "title": "List of CBS television affiliates",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1386976722"
+    },
+    "wikipedia_nbc_affiliates": {
+      "title": "List of NBC television affiliates",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1375154289"
+    },
+    "wikipedia_abc_affiliates": {
+      "title": "List of American Broadcasting Company television affiliates",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1386976829"
+    },
+    "wikipedia_fox_affiliates": {
+      "title": "List of Fox Broadcasting Company affiliates",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1385708774"
+    },
+    "wikipedia_cw_affiliates": {
+      "title": "List of The CW affiliates",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1385147018"
+    },
+    "wikipedia_mlb_broadcasters": {
+      "title": "List of current Major League Baseball broadcasters",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388895889"
+    },
+    "wikipedia_nba_broadcasters": {
+      "title": "List of current NBA broadcasters",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390530940"
+    },
+    "wikipedia_nhl_broadcasters": {
+      "title": "List of current National Hockey League broadcasters",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389353304"
+    }
+  },
+  "markets": {
+    "atlanta": {
+      "name": "Atlanta",
+      "country": "US",
+      "affiliates": {
+        "CBS": "WUPA",
+        "NBC": "WXIA",
+        "ABC": "WSB",
+        "FOX": "WAGA",
+        "CW": "WPCH"
+      },
+      "sources": [
+        "wikipedia_cbs_affiliates",
+        "wikipedia_nbc_affiliates",
+        "wikipedia_abc_affiliates",
+        "wikipedia_fox_affiliates",
+        "wikipedia_cw_affiliates"
+      ],
+      "confidence": "likely"
+    },
+    "baltimore": {
+      "name": "Baltimore",
+      "country": "US",
+      "affiliates": {
+        "CBS": "WJZ",
+        "NBC": "WBAL",
+        "ABC": "WMAR",
+        "FOX": "WBFF",
+        "CW": "WNUV"
+      },
+      "sources": [
+        "wikipedia_cbs_affiliates",
+        "wikipedia_nbc_affiliates",
+        "wikipedia_abc_affiliates",
+        "wikipedia_fox_affiliates",
+        "wikipedia_cw_affiliates"
+      ],
+      "confidence": "likely"
+    },
+    "boston": {
+      "name": "Boston",
+      "country": "US",
+      "affiliates": {
+        "CBS": "WBZ",
+        "NBC": "WBTS",
+        "ABC": "WCVB",
+        "FOX": "WFXT",
+        "CW": "WLVI"
+      },
+      "sources": [
+        "wikipedia_cbs_affiliates",
+        "wikipedia_nbc_affiliates",
+        "wikipedia_abc_affiliates",
+        "wikipedia_fox_affiliates",
+        "wikipedia_cw_affiliates"
+      ],
+      "confidence": "likely"
+    },
+    "buffalo": {
+      "name": "Buffalo",
+      "country": "US",
+      "affiliates": {
+        "CBS": "WIVB",
+        "NBC": "WGRZ",
+        "ABC": "WKBW",
+        "FOX": "WUTV",
+        "CW": "WNLO"
+      },
+      "sources": [
+        "wikipedia_cbs_affiliates",
+        "wikipedia_nbc_affiliates",
+        "wikipedia_abc_affiliates",
+        "wikipedia_fox_affiliates",
+        "wikipedia_cw_affiliates"
+      ],
+      "confidence": "likely"
+    },
+    "charlotte": {
+      "name": "Charlotte",
+      "country": "US",
+      "affiliates": {
+        "CBS": "WBTV",
+        "NBC": "WCNC",
+        "ABC": "WSOC",
+        "FOX": "WJZY",
+        "CW": "WMYT"
+      },
+      "sources": [
+        "wikipedia_cbs_affiliates",
+        "wikipedia_nbc_affiliates",
+        "wikipedia_abc_affiliates",
+        "wikipedia_fox_affiliates",
+        "wikipedia_cw_affiliates"
+      ],
+      "confidence": "likely"
+    },
+    "chicago": {
+      "name": "Chicago",
+      "country": "US",
+      "affiliates": {
+        "CBS": "WBBM",
+        "NBC": "WMAQ",
+        "ABC": "WLS",
+        "FOX": "WFLD",
+        "CW": "WGN"
+      },
+      "sources": [
+        "wikipedia_cbs_affiliates",
+        "wikipedia_nbc_affiliates",
+        "wikipedia_abc_affiliates",
+        "wikipedia_fox_affiliates",
+        "wikipedia_cw_affiliates"
+      ],
+      "confidence": "likely"
+    },
+    "cincinnati": {
+      "name": "Cincinnati",
+      "country": "US",
+      "affiliates": {
+        "CBS": "WKRC",
+        "NBC": "WLWT",
+        "ABC": "WCPO",
+        "FOX": "WXIX",
+        "CW": "WKRC"
+      },
+      "sources": [
+        "wikipedia_cbs_affiliates",
+        "wikipedia_nbc_affiliates",
+        "wikipedia_abc_affiliates",
+        "wikipedia_fox_affiliates",
+        "wikipedia_cw_affiliates"
+      ],
+      "confidence": "likely",
+      "notes": "CW: on subchannel WKRC 12.2"
+    },
+    "cleveland": {
+      "name": "Cleveland",
+      "country": "US",
+      "affiliates": {
+        "CBS": "WOIO",
+        "NBC": "WKYC",
+        "ABC": "WEWS",
+        "FOX": "WJW",
+        "CW": "WBNX"
+      },
+      "sources": [
+        "wikipedia_cbs_affiliates",
+        "wikipedia_nbc_affiliates",
+        "wikipedia_abc_affiliates",
+        "wikipedia_fox_affiliates",
+        "wikipedia_cw_affiliates"
+      ],
+      "confidence": "likely"
+    },
+    "columbus": {
+      "name": "Columbus, OH",
+      "country": "US",
+      "affiliates": {
+        "CBS": "WBNS",
+        "NBC": "WCMH",
+        "ABC": "WSYX",
+        "FOX": "WSYX",
+        "CW": "WWHO"
+      },
+      "sources": [
+        "wikipedia_cbs_affiliates",
+        "wikipedia_nbc_affiliates",
+        "wikipedia_abc_affiliates",
+        "wikipedia_fox_affiliates",
+        "wikipedia_cw_affiliates"
+      ],
+      "confidence": "likely",
+      "notes": "FOX: on subchannel WSYX 6.3"
+    },
+    "dallas": {
+      "name": "Dallas-Fort Worth",
+      "country": "US",
+      "affiliates": {
+        "CBS": "KTVT",
+        "NBC": "KXAS",
+        "ABC": "WFAA",
+        "FOX": "KDFW",
+        "CW": "KDAF"
+      },
+      "sources": [
+        "wikipedia_cbs_affiliates",
+        "wikipedia_nbc_affiliates",
+        "wikipedia_abc_affiliates",
+        "wikipedia_fox_affiliates",
+        "wikipedia_cw_affiliates"
+      ],
+      "confidence": "likely"
+    },
+    "denver": {
+      "name": "Denver",
+      "country": "US",
+      "affiliates": {
+        "CBS": "KCNC",
+        "NBC": "KUSA",
+        "ABC": "KMGH",
+        "FOX": "KDVR",
+        "CW": "KWGN"
+      },
+      "sources": [
+        "wikipedia_cbs_affiliates",
+        "wikipedia_nbc_affiliates",
+        "wikipedia_abc_affiliates",
+        "wikipedia_fox_affiliates",
+        "wikipedia_cw_affiliates"
+      ],
+      "confidence": "verified"
+    },
+    "detroit": {
+      "name": "Detroit",
+      "country": "US",
+      "affiliates": {
+        "CBS": "WWJ",
+        "NBC": "WDIV",
+        "ABC": "WXYZ",
+        "FOX": "WJBK",
+        "CW": "WKBD"
+      },
+      "sources": [
+        "wikipedia_cbs_affiliates",
+        "wikipedia_nbc_affiliates",
+        "wikipedia_abc_affiliates",
+        "wikipedia_fox_affiliates",
+        "wikipedia_cw_affiliates"
+      ],
+      "confidence": "likely"
+    },
+    "green_bay": {
+      "name": "Green Bay",
+      "country": "US",
+      "affiliates": {
+        "CBS": "WFRV",
+        "NBC": "WGBA",
+        "ABC": "WBAY",
+        "FOX": "WLUK",
+        "CW": "WCWF"
+      },
+      "sources": [
+        "wikipedia_cbs_affiliates",
+        "wikipedia_nbc_affiliates",
+        "wikipedia_abc_affiliates",
+        "wikipedia_fox_affiliates",
+        "wikipedia_cw_affiliates"
+      ],
+      "confidence": "likely"
+    },
+    "houston": {
+      "name": "Houston",
+      "country": "US",
+      "affiliates": {
+        "CBS": "KHOU",
+        "NBC": "KPRC",
+        "ABC": "KTRK",
+        "FOX": "KRIV",
+        "CW": "KIAH"
+      },
+      "sources": [
+        "wikipedia_cbs_affiliates",
+        "wikipedia_nbc_affiliates",
+        "wikipedia_abc_affiliates",
+        "wikipedia_fox_affiliates",
+        "wikipedia_cw_affiliates"
+      ],
+      "confidence": "likely"
+    },
+    "indianapolis": {
+      "name": "Indianapolis",
+      "country": "US",
+      "affiliates": {
+        "CBS": "WTTV",
+        "NBC": "WTHR",
+        "ABC": "WRTV",
+        "FOX": "WXIN",
+        "CW": "WISH"
+      },
+      "sources": [
+        "wikipedia_cbs_affiliates",
+        "wikipedia_nbc_affiliates",
+        "wikipedia_abc_affiliates",
+        "wikipedia_fox_affiliates",
+        "wikipedia_cw_affiliates"
+      ],
+      "confidence": "likely",
+      "notes": "CBS: also WTTK"
+    },
+    "jacksonville": {
+      "name": "Jacksonville",
+      "country": "US",
+      "affiliates": {
+        "CBS": "WJAX",
+        "NBC": "WTLV",
+        "ABC": "WJXX",
+        "FOX": "WFOX",
+        "CW": "WCWJ"
+      },
+      "sources": [
+        "wikipedia_cbs_affiliates",
+        "wikipedia_nbc_affiliates",
+        "wikipedia_abc_affiliates",
+        "wikipedia_fox_affiliates",
+        "wikipedia_cw_affiliates"
+      ],
+      "confidence": "likely"
+    },
+    "kansas_city": {
+      "name": "Kansas City",
+      "country": "US",
+      "affiliates": {
+        "CBS": "KCTV",
+        "NBC": "KSHB",
+        "ABC": "KMBC",
+        "FOX": "WDAF",
+        "CW": "KCWE"
+      },
+      "sources": [
+        "wikipedia_cbs_affiliates",
+        "wikipedia_nbc_affiliates",
+        "wikipedia_abc_affiliates",
+        "wikipedia_fox_affiliates",
+        "wikipedia_cw_affiliates"
+      ],
+      "confidence": "likely"
+    },
+    "las_vegas": {
+      "name": "Las Vegas",
+      "country": "US",
+      "affiliates": {
+        "CBS": "KLAS",
+        "NBC": "KSNV",
+        "ABC": "KTNV",
+        "FOX": "KVVU",
+        "CW": "KVCW"
+      },
+      "sources": [
+        "wikipedia_cbs_affiliates",
+        "wikipedia_nbc_affiliates",
+        "wikipedia_abc_affiliates",
+        "wikipedia_fox_affiliates",
+        "wikipedia_cw_affiliates"
+      ],
+      "confidence": "likely"
+    },
+    "los_angeles": {
+      "name": "Los Angeles",
+      "country": "US",
+      "affiliates": {
+        "CBS": "KCBS",
+        "NBC": "KNBC",
+        "ABC": "KABC",
+        "FOX": "KTTV",
+        "CW": "KTLA"
+      },
+      "sources": [
+        "wikipedia_cbs_affiliates",
+        "wikipedia_nbc_affiliates",
+        "wikipedia_abc_affiliates",
+        "wikipedia_fox_affiliates",
+        "wikipedia_cw_affiliates"
+      ],
+      "confidence": "likely"
+    },
+    "memphis": {
+      "name": "Memphis",
+      "country": "US",
+      "affiliates": {
+        "CBS": "WREG",
+        "NBC": "WMC",
+        "ABC": "WATN",
+        "FOX": "WHBQ",
+        "CW": "WLMT"
+      },
+      "sources": [
+        "wikipedia_cbs_affiliates",
+        "wikipedia_nbc_affiliates",
+        "wikipedia_abc_affiliates",
+        "wikipedia_fox_affiliates",
+        "wikipedia_cw_affiliates"
+      ],
+      "confidence": "likely"
+    },
+    "miami": {
+      "name": "Miami",
+      "country": "US",
+      "affiliates": {
+        "CBS": "WFOR",
+        "NBC": "WTVJ",
+        "ABC": "WSVN",
+        "FOX": "WSVN",
+        "CW": "WBFS"
+      },
+      "sources": [
+        "wikipedia_cbs_affiliates",
+        "wikipedia_nbc_affiliates",
+        "wikipedia_abc_affiliates",
+        "wikipedia_fox_affiliates",
+        "wikipedia_cw_affiliates"
+      ],
+      "confidence": "likely",
+      "notes": "ABC: on subchannel WSVN 7.2; ABC: also WDFL-LD"
+    },
+    "milwaukee": {
+      "name": "Milwaukee",
+      "country": "US",
+      "affiliates": {
+        "CBS": "WDJT",
+        "NBC": "WTMJ",
+        "ABC": "WISN",
+        "FOX": "WITI",
+        "CW": "WVTV"
+      },
+      "sources": [
+        "wikipedia_cbs_affiliates",
+        "wikipedia_nbc_affiliates",
+        "wikipedia_abc_affiliates",
+        "wikipedia_fox_affiliates",
+        "wikipedia_cw_affiliates"
+      ],
+      "confidence": "likely"
+    },
+    "minneapolis": {
+      "name": "Minneapolis-St. Paul",
+      "country": "US",
+      "affiliates": {
+        "CBS": "WCCO",
+        "NBC": "KARE",
+        "ABC": "KSTP",
+        "FOX": "KMSP",
+        "CW": "WUCW"
+      },
+      "sources": [
+        "wikipedia_cbs_affiliates",
+        "wikipedia_nbc_affiliates",
+        "wikipedia_abc_affiliates",
+        "wikipedia_fox_affiliates",
+        "wikipedia_cw_affiliates"
+      ],
+      "confidence": "likely"
+    },
+    "nashville": {
+      "name": "Nashville",
+      "country": "US",
+      "affiliates": {
+        "CBS": "WTVF",
+        "NBC": "WSMV",
+        "ABC": "WKRN",
+        "FOX": "WZTV",
+        "CW": "WZTV"
+      },
+      "sources": [
+        "wikipedia_cbs_affiliates",
+        "wikipedia_nbc_affiliates",
+        "wikipedia_abc_affiliates",
+        "wikipedia_fox_affiliates",
+        "wikipedia_cw_affiliates"
+      ],
+      "confidence": "likely",
+      "notes": "CW: on subchannel WZTV 17.2"
+    },
+    "new_orleans": {
+      "name": "New Orleans",
+      "country": "US",
+      "affiliates": {
+        "CBS": "WWL",
+        "NBC": "WDSU",
+        "ABC": "WGNO",
+        "FOX": "WVUE",
+        "CW": "WNOL"
+      },
+      "sources": [
+        "wikipedia_cbs_affiliates",
+        "wikipedia_nbc_affiliates",
+        "wikipedia_abc_affiliates",
+        "wikipedia_fox_affiliates",
+        "wikipedia_cw_affiliates"
+      ],
+      "confidence": "likely"
+    },
+    "new_york": {
+      "name": "New York",
+      "country": "US",
+      "affiliates": {
+        "CBS": "WCBS",
+        "NBC": "WNBC",
+        "ABC": "WABC",
+        "FOX": "WNYW",
+        "CW": "WPIX"
+      },
+      "sources": [
+        "wikipedia_cbs_affiliates",
+        "wikipedia_nbc_affiliates",
+        "wikipedia_abc_affiliates",
+        "wikipedia_fox_affiliates",
+        "wikipedia_cw_affiliates"
+      ],
+      "confidence": "likely"
+    },
+    "oklahoma_city": {
+      "name": "Oklahoma City",
+      "country": "US",
+      "affiliates": {
+        "CBS": "KWTV",
+        "NBC": "KFOR",
+        "ABC": "KOCO",
+        "FOX": "KOKH",
+        "CW": "KAUT"
+      },
+      "sources": [
+        "wikipedia_cbs_affiliates",
+        "wikipedia_nbc_affiliates",
+        "wikipedia_abc_affiliates",
+        "wikipedia_fox_affiliates",
+        "wikipedia_cw_affiliates"
+      ],
+      "confidence": "likely"
+    },
+    "orlando": {
+      "name": "Orlando",
+      "country": "US",
+      "affiliates": {
+        "CBS": "WKMG",
+        "NBC": "WESH",
+        "ABC": "WFTV",
+        "FOX": "WOFL",
+        "CW": "WKCF"
+      },
+      "sources": [
+        "wikipedia_cbs_affiliates",
+        "wikipedia_nbc_affiliates",
+        "wikipedia_abc_affiliates",
+        "wikipedia_fox_affiliates",
+        "wikipedia_cw_affiliates"
+      ],
+      "confidence": "likely"
+    },
+    "philadelphia": {
+      "name": "Philadelphia",
+      "country": "US",
+      "affiliates": {
+        "CBS": "KYW",
+        "NBC": "WCAU",
+        "ABC": "WPVI",
+        "FOX": "WTXF",
+        "CW": "WPHL"
+      },
+      "sources": [
+        "wikipedia_cbs_affiliates",
+        "wikipedia_nbc_affiliates",
+        "wikipedia_abc_affiliates",
+        "wikipedia_fox_affiliates",
+        "wikipedia_cw_affiliates"
+      ],
+      "confidence": "likely"
+    },
+    "phoenix": {
+      "name": "Phoenix",
+      "country": "US",
+      "affiliates": {
+        "CBS": "KPHO",
+        "NBC": "KPNX",
+        "ABC": "KNXV",
+        "FOX": "KSAZ",
+        "CW": "KAZT"
+      },
+      "sources": [
+        "wikipedia_cbs_affiliates",
+        "wikipedia_nbc_affiliates",
+        "wikipedia_abc_affiliates",
+        "wikipedia_fox_affiliates",
+        "wikipedia_cw_affiliates"
+      ],
+      "confidence": "likely",
+      "notes": "CW: also KAZT-CD"
+    },
+    "pittsburgh": {
+      "name": "Pittsburgh",
+      "country": "US",
+      "affiliates": {
+        "CBS": "KDKA",
+        "NBC": "WPXI",
+        "ABC": "WTAE",
+        "FOX": "WPGH",
+        "CW": "WPNT"
+      },
+      "sources": [
+        "wikipedia_cbs_affiliates",
+        "wikipedia_nbc_affiliates",
+        "wikipedia_abc_affiliates",
+        "wikipedia_fox_affiliates",
+        "wikipedia_cw_affiliates"
+      ],
+      "confidence": "likely"
+    },
+    "portland_or": {
+      "name": "Portland, OR",
+      "country": "US",
+      "affiliates": {
+        "CBS": "KOIN",
+        "NBC": "KGW",
+        "ABC": "KATU",
+        "FOX": "KPTV",
+        "CW": "KRCW"
+      },
+      "sources": [
+        "wikipedia_cbs_affiliates",
+        "wikipedia_nbc_affiliates",
+        "wikipedia_abc_affiliates",
+        "wikipedia_fox_affiliates",
+        "wikipedia_cw_affiliates"
+      ],
+      "confidence": "likely"
+    },
+    "raleigh": {
+      "name": "Raleigh-Durham",
+      "country": "US",
+      "affiliates": {
+        "CBS": "WNCN",
+        "NBC": "WRAL",
+        "ABC": "WTVD",
+        "FOX": "WRAZ",
+        "CW": "WLFL"
+      },
+      "sources": [
+        "wikipedia_cbs_affiliates",
+        "wikipedia_nbc_affiliates",
+        "wikipedia_abc_affiliates",
+        "wikipedia_fox_affiliates",
+        "wikipedia_cw_affiliates"
+      ],
+      "confidence": "likely"
+    },
+    "sacramento": {
+      "name": "Sacramento",
+      "country": "US",
+      "affiliates": {
+        "CBS": "KOVR",
+        "NBC": "KCRA",
+        "ABC": "KXTV",
+        "FOX": "KTXL",
+        "CW": "KQCA"
+      },
+      "sources": [
+        "wikipedia_cbs_affiliates",
+        "wikipedia_nbc_affiliates",
+        "wikipedia_abc_affiliates",
+        "wikipedia_fox_affiliates",
+        "wikipedia_cw_affiliates"
+      ],
+      "confidence": "likely"
+    },
+    "salt_lake_city": {
+      "name": "Salt Lake City",
+      "country": "US",
+      "affiliates": {
+        "CBS": "KUTV",
+        "NBC": "KSL",
+        "ABC": "KTVX",
+        "FOX": "KSTU",
+        "CW": "KUCW"
+      },
+      "sources": [
+        "wikipedia_cbs_affiliates",
+        "wikipedia_nbc_affiliates",
+        "wikipedia_abc_affiliates",
+        "wikipedia_fox_affiliates",
+        "wikipedia_cw_affiliates"
+      ],
+      "confidence": "likely"
+    },
+    "san_antonio": {
+      "name": "San Antonio",
+      "country": "US",
+      "affiliates": {
+        "CBS": "KENS",
+        "NBC": "WOAI",
+        "ABC": "KSAT",
+        "FOX": "KABB",
+        "CW": "WOAI"
+      },
+      "sources": [
+        "wikipedia_cbs_affiliates",
+        "wikipedia_nbc_affiliates",
+        "wikipedia_abc_affiliates",
+        "wikipedia_fox_affiliates",
+        "wikipedia_cw_affiliates"
+      ],
+      "confidence": "likely",
+      "notes": "CW: on subchannel WOAI 4.2"
+    },
+    "san_diego": {
+      "name": "San Diego",
+      "country": "US",
+      "affiliates": {
+        "CBS": "KFMB",
+        "NBC": "KNSD",
+        "ABC": "KGTV",
+        "FOX": "KSWB",
+        "CW": "KUSI"
+      },
+      "sources": [
+        "wikipedia_cbs_affiliates",
+        "wikipedia_nbc_affiliates",
+        "wikipedia_abc_affiliates",
+        "wikipedia_fox_affiliates",
+        "wikipedia_cw_affiliates"
+      ],
+      "confidence": "likely"
+    },
+    "san_francisco": {
+      "name": "San Francisco Bay Area",
+      "country": "US",
+      "affiliates": {
+        "CBS": "KPIX",
+        "NBC": "KNTV",
+        "ABC": "KGO",
+        "FOX": "KTVU",
+        "CW": "KRON"
+      },
+      "sources": [
+        "wikipedia_cbs_affiliates",
+        "wikipedia_nbc_affiliates",
+        "wikipedia_abc_affiliates",
+        "wikipedia_fox_affiliates",
+        "wikipedia_cw_affiliates"
+      ],
+      "confidence": "likely"
+    },
+    "seattle": {
+      "name": "Seattle-Tacoma",
+      "country": "US",
+      "affiliates": {
+        "CBS": "KIRO",
+        "NBC": "KING",
+        "ABC": "KOMO",
+        "FOX": "KCPQ",
+        "CW": "KUNS"
+      },
+      "sources": [
+        "wikipedia_cbs_affiliates",
+        "wikipedia_nbc_affiliates",
+        "wikipedia_abc_affiliates",
+        "wikipedia_fox_affiliates",
+        "wikipedia_cw_affiliates"
+      ],
+      "confidence": "likely"
+    },
+    "st_louis": {
+      "name": "St. Louis",
+      "country": "US",
+      "affiliates": {
+        "CBS": "KMOV",
+        "NBC": "KSDK",
+        "ABC": "KMOV",
+        "FOX": "KTVI",
+        "CW": "KPLR"
+      },
+      "sources": [
+        "wikipedia_cbs_affiliates",
+        "wikipedia_nbc_affiliates",
+        "wikipedia_abc_affiliates",
+        "wikipedia_fox_affiliates",
+        "wikipedia_cw_affiliates"
+      ],
+      "confidence": "likely"
+    },
+    "tampa": {
+      "name": "Tampa-St. Petersburg",
+      "country": "US",
+      "affiliates": {
+        "CBS": "WTSP",
+        "NBC": "WFLA",
+        "ABC": "WFTS",
+        "FOX": "WTVT",
+        "CW": "WTTA"
+      },
+      "sources": [
+        "wikipedia_cbs_affiliates",
+        "wikipedia_nbc_affiliates",
+        "wikipedia_abc_affiliates",
+        "wikipedia_fox_affiliates",
+        "wikipedia_cw_affiliates"
+      ],
+      "confidence": "likely"
+    },
+    "washington": {
+      "name": "Washington, DC",
+      "country": "US",
+      "affiliates": {
+        "CBS": "WUSA",
+        "NBC": "WRC",
+        "ABC": "WJLA",
+        "FOX": "WTTG",
+        "CW": "WDCW"
+      },
+      "sources": [
+        "wikipedia_cbs_affiliates",
+        "wikipedia_nbc_affiliates",
+        "wikipedia_abc_affiliates",
+        "wikipedia_fox_affiliates",
+        "wikipedia_cw_affiliates"
+      ],
+      "confidence": "likely"
+    },
+    "calgary": {
+      "name": "Calgary",
+      "country": "CA",
+      "affiliates": {},
+      "sources": [],
+      "confidence": "unknown"
+    },
+    "edmonton": {
+      "name": "Edmonton",
+      "country": "CA",
+      "affiliates": {},
+      "sources": [],
+      "confidence": "unknown"
+    },
+    "montreal": {
+      "name": "Montreal",
+      "country": "CA",
+      "affiliates": {},
+      "sources": [],
+      "confidence": "unknown"
+    },
+    "ottawa": {
+      "name": "Ottawa",
+      "country": "CA",
+      "affiliates": {},
+      "sources": [],
+      "confidence": "unknown"
+    },
+    "toronto": {
+      "name": "Toronto",
+      "country": "CA",
+      "affiliates": {},
+      "sources": [],
+      "confidence": "unknown"
+    },
+    "vancouver": {
+      "name": "Vancouver",
+      "country": "CA",
+      "affiliates": {},
+      "sources": [],
+      "confidence": "unknown"
+    },
+    "winnipeg": {
+      "name": "Winnipeg",
+      "country": "CA",
+      "affiliates": {},
+      "sources": [],
+      "confidence": "unknown"
+    }
+  },
+  "teams": {
+    "mlb": {
+      "ARI": {
+        "name": "Arizona Diamondbacks",
+        "market": "phoenix",
+        "channels": [
+          "Dbacks.tv",
+          "KPNX"
+        ],
+        "sources": [
+          "wikipedia_mlb_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "ATH": {
+        "name": "Athletics",
+        "market": "sacramento",
+        "channels": [
+          "NBC Sports California",
+          "NBC Sports California Plus",
+          "Athletics.tv",
+          "KVVU"
+        ],
+        "sources": [
+          "wikipedia_mlb_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "ATL": {
+        "name": "Atlanta Braves",
+        "market": "atlanta",
+        "channels": [
+          "BravesVision",
+          "Braves.tv",
+          "WANF",
+          "WPCH"
+        ],
+        "sources": [
+          "wikipedia_mlb_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "BAL": {
+        "name": "Baltimore Orioles",
+        "market": "baltimore",
+        "channels": [
+          "MASN"
+        ],
+        "sources": [
+          "wikipedia_mlb_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "BOS": {
+        "name": "Boston Red Sox",
+        "market": "boston",
+        "channels": [
+          "NESN",
+          "NESN 360",
+          "WHDH"
+        ],
+        "sources": [
+          "wikipedia_mlb_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "CHC": {
+        "name": "Chicago Cubs",
+        "market": "chicago",
+        "channels": [
+          "Marquee Sports Network"
+        ],
+        "sources": [
+          "wikipedia_mlb_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "CHW": {
+        "name": "Chicago White Sox",
+        "market": "chicago",
+        "channels": [
+          "Chicago Sports Network",
+          "KDMI"
+        ],
+        "sources": [
+          "wikipedia_mlb_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "CIN": {
+        "name": "Cincinnati Reds",
+        "market": "cincinnati",
+        "channels": [
+          "Reds.tv",
+          "WXIX"
+        ],
+        "sources": [
+          "wikipedia_mlb_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "CLE": {
+        "name": "Cleveland Guardians",
+        "market": "cleveland",
+        "channels": [
+          "Guardians.tv",
+          "WKYC"
+        ],
+        "sources": [
+          "wikipedia_mlb_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "COL": {
+        "name": "Colorado Rockies",
+        "market": "denver",
+        "channels": [
+          "Rockies.tv",
+          "KUSA",
+          "KTVD"
+        ],
+        "sources": [
+          "wikipedia_mlb_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "DET": {
+        "name": "Detroit Tigers",
+        "market": "detroit",
+        "channels": [
+          "Detroit SportsNet",
+          "Tigers.tv",
+          "WJBK"
+        ],
+        "sources": [
+          "wikipedia_mlb_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "HOU": {
+        "name": "Houston Astros",
+        "market": "houston",
+        "channels": [
+          "Space City Home Network"
+        ],
+        "sources": [
+          "wikipedia_mlb_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "KC": {
+        "name": "Kansas City Royals",
+        "market": "kansas_city",
+        "channels": [
+          "Royals.tv",
+          "KCTV",
+          "KSMO"
+        ],
+        "sources": [
+          "wikipedia_mlb_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "LAA": {
+        "name": "Los Angeles Angels",
+        "market": "los_angeles",
+        "channels": [
+          "Angels Broadcast Television",
+          "Angels.tv",
+          "KCOP"
+        ],
+        "sources": [
+          "wikipedia_mlb_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "LAD": {
+        "name": "Los Angeles Dodgers",
+        "market": "los_angeles",
+        "channels": [
+          "Spectrum SportsNet LA"
+        ],
+        "sources": [
+          "wikipedia_mlb_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "MIA": {
+        "name": "Miami Marlins",
+        "market": "miami",
+        "channels": [
+          "WFOR",
+          "WBFS"
+        ],
+        "sources": [
+          "wikipedia_mlb_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "MIL": {
+        "name": "Milwaukee Brewers",
+        "market": "milwaukee",
+        "channels": [
+          "Brewers.tv",
+          "WITI"
+        ],
+        "sources": [
+          "wikipedia_mlb_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "MIN": {
+        "name": "Minnesota Twins",
+        "market": "minneapolis",
+        "channels": [
+          "Twins.tv",
+          "KMSP"
+        ],
+        "sources": [
+          "wikipedia_mlb_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "NYM": {
+        "name": "New York Mets",
+        "market": "new_york",
+        "channels": [
+          "SNY",
+          "WPIX"
+        ],
+        "sources": [
+          "wikipedia_mlb_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "NYY": {
+        "name": "New York Yankees",
+        "market": "new_york",
+        "channels": [
+          "YES Network"
+        ],
+        "sources": [
+          "wikipedia_mlb_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "PHI": {
+        "name": "Philadelphia Phillies",
+        "market": "philadelphia",
+        "channels": [
+          "NBC Sports Philadelphia",
+          "NBC Sports Philadelphia Plus",
+          "Phillies.tv",
+          "WCAU"
+        ],
+        "sources": [
+          "wikipedia_mlb_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "PIT": {
+        "name": "Pittsburgh Pirates",
+        "market": "pittsburgh",
+        "channels": [
+          "SportsNet Pittsburgh"
+        ],
+        "sources": [
+          "wikipedia_mlb_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "SD": {
+        "name": "San Diego Padres",
+        "market": "san_diego",
+        "channels": [
+          "Padres.tv",
+          "KFMB"
+        ],
+        "sources": [
+          "wikipedia_mlb_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "SEA": {
+        "name": "Seattle Mariners",
+        "market": "seattle",
+        "channels": [
+          "Mariners.tv",
+          "KING"
+        ],
+        "sources": [
+          "wikipedia_mlb_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "SF": {
+        "name": "San Francisco Giants",
+        "market": "san_francisco",
+        "channels": [
+          "NBC Sports Bay Area",
+          "NBC Sports Bay Area Plus",
+          "Giants.tv",
+          "KNTV"
+        ],
+        "sources": [
+          "wikipedia_mlb_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "STL": {
+        "name": "St. Louis Cardinals",
+        "market": "st_louis",
+        "channels": [
+          "Matrix Midwest",
+          "Cardinals.tv",
+          "KMOV"
+        ],
+        "sources": [
+          "wikipedia_mlb_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "TB": {
+        "name": "Tampa Bay Rays",
+        "market": "tampa",
+        "channels": [
+          "Rays.tv",
+          "WMOR"
+        ],
+        "sources": [
+          "wikipedia_mlb_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "TEX": {
+        "name": "Texas Rangers",
+        "market": "dallas",
+        "channels": [
+          "Rangers Sports Network",
+          "KDAF"
+        ],
+        "sources": [
+          "wikipedia_mlb_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "TOR": {
+        "name": "Toronto Blue Jays",
+        "market": "toronto",
+        "channels": [
+          "Sportsnet",
+          "Sportsnet One"
+        ],
+        "sources": [
+          "wikipedia_mlb_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "WSH": {
+        "name": "Washington Nationals",
+        "market": "washington",
+        "channels": [
+          "Nationals.tv",
+          "WTTG",
+          "WDCA"
+        ],
+        "sources": [
+          "wikipedia_mlb_broadcasters"
+        ],
+        "confidence": "likely"
+      }
+    },
+    "nba": {
+      "ATL": {
+        "name": "Atlanta Hawks",
+        "market": "atlanta",
+        "channels": [
+          "Peachtree Sports Network",
+          "WANF",
+          "WPCH"
+        ],
+        "sources": [
+          "wikipedia_nba_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "BKN": {
+        "name": "Brooklyn Nets",
+        "market": "new_york",
+        "channels": [
+          "YES Network",
+          "WLNY"
+        ],
+        "sources": [
+          "wikipedia_nba_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "BOS": {
+        "name": "Boston Celtics",
+        "market": "boston",
+        "channels": [
+          "NBC Sports Boston"
+        ],
+        "sources": [
+          "wikipedia_nba_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "CHA": {
+        "name": "Charlotte Hornets",
+        "market": "charlotte",
+        "channels": [
+          "Palmetto Sports & Entertainment Network",
+          "WAXN",
+          "WSOC"
+        ],
+        "sources": [
+          "wikipedia_nba_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "CHI": {
+        "name": "Chicago Bulls",
+        "market": "chicago",
+        "channels": [
+          "Chicago Sports Network",
+          "KDMI"
+        ],
+        "sources": [
+          "wikipedia_nba_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "CLE": {
+        "name": "Cleveland Cavaliers",
+        "market": "cleveland",
+        "channels": [
+          "Rock Entertainment Sports Network"
+        ],
+        "sources": [
+          "wikipedia_nba_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "DAL": {
+        "name": "Dallas Mavericks",
+        "market": "dallas",
+        "channels": [
+          "MavsTV",
+          "KFAA",
+          "WFAA",
+          "KWKT"
+        ],
+        "sources": [
+          "wikipedia_nba_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "DEN": {
+        "name": "Denver Nuggets",
+        "market": "denver",
+        "channels": [
+          "Altitude Sports",
+          "KTVD",
+          "KUSA"
+        ],
+        "sources": [
+          "wikipedia_nba_broadcasters"
+        ],
+        "confidence": "verified"
+      },
+      "DET": {
+        "name": "Detroit Pistons",
+        "market": "detroit",
+        "channels": [
+          "WMYD",
+          "WXYZ",
+          "WXMI"
+        ],
+        "sources": [
+          "wikipedia_nba_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "GS": {
+        "name": "Golden State Warriors",
+        "market": "san_francisco",
+        "channels": [
+          "NBC Sports Bay Area"
+        ],
+        "sources": [
+          "wikipedia_nba_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "HOU": {
+        "name": "Houston Rockets",
+        "market": "houston",
+        "channels": [
+          "Space City Home Network"
+        ],
+        "sources": [
+          "wikipedia_nba_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "IND": {
+        "name": "Indiana Pacers",
+        "market": "indianapolis",
+        "channels": [
+          "WTTV",
+          "WXIN"
+        ],
+        "sources": [
+          "wikipedia_nba_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "LAC": {
+        "name": "LA Clippers",
+        "market": "los_angeles",
+        "channels": [
+          "ClipperVision",
+          "KTLA"
+        ],
+        "sources": [
+          "wikipedia_nba_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "LAL": {
+        "name": "Los Angeles Lakers",
+        "market": "los_angeles",
+        "channels": [
+          "Spectrum SportsNet"
+        ],
+        "sources": [
+          "wikipedia_nba_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "MEM": {
+        "name": "Memphis Grizzlies",
+        "market": "memphis",
+        "channels": [
+          "WATN"
+        ],
+        "sources": [
+          "wikipedia_nba_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "MIA": {
+        "name": "Miami Heat",
+        "market": "miami",
+        "channels": [
+          "WPLG",
+          "WTCN"
+        ],
+        "sources": [
+          "wikipedia_nba_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "MIL": {
+        "name": "Milwaukee Bucks",
+        "market": "milwaukee",
+        "channels": [
+          "WVTV",
+          "WBAY"
+        ],
+        "sources": [
+          "wikipedia_nba_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "MIN": {
+        "name": "Minnesota Timberwolves",
+        "market": "minneapolis",
+        "channels": [
+          "North Star Sports & Entertainment Network"
+        ],
+        "sources": [
+          "wikipedia_nba_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "NO": {
+        "name": "New Orleans Pelicans",
+        "market": "new_orleans",
+        "channels": [
+          "Gulf Coast Sports & Entertainment Network",
+          "WVUE",
+          "KALB"
+        ],
+        "sources": [
+          "wikipedia_nba_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "NY": {
+        "name": "New York Knicks",
+        "market": "new_york",
+        "channels": [
+          "MSG Network"
+        ],
+        "sources": [
+          "wikipedia_nba_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "OKC": {
+        "name": "Oklahoma City Thunder",
+        "market": "oklahoma_city",
+        "channels": [
+          "Thunder Gameday Network",
+          "KSBI",
+          "KOTV",
+          "KWTV"
+        ],
+        "sources": [
+          "wikipedia_nba_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "ORL": {
+        "name": "Orlando Magic",
+        "market": "orlando",
+        "channels": [
+          "WRDQ",
+          "WFTV",
+          "WJAX",
+          "WFOX"
+        ],
+        "sources": [
+          "wikipedia_nba_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "PHI": {
+        "name": "Philadelphia 76ers",
+        "market": "philadelphia",
+        "channels": [
+          "NBC Sports Philadelphia"
+        ],
+        "sources": [
+          "wikipedia_nba_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "PHX": {
+        "name": "Phoenix Suns",
+        "market": "phoenix",
+        "channels": [
+          "Arizona's Family Sports",
+          "KTVK",
+          "KAZF"
+        ],
+        "sources": [
+          "wikipedia_nba_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "POR": {
+        "name": "Portland Trail Blazers",
+        "market": "portland_or",
+        "channels": [
+          "Rip City TV Network",
+          "KUNP",
+          "KATU",
+          "KVAL"
+        ],
+        "sources": [
+          "wikipedia_nba_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "SA": {
+        "name": "San Antonio Spurs",
+        "market": "san_antonio",
+        "channels": [
+          "WOAI"
+        ],
+        "sources": [
+          "wikipedia_nba_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "SAC": {
+        "name": "Sacramento Kings",
+        "market": "sacramento",
+        "channels": [
+          "NBC Sports California"
+        ],
+        "sources": [
+          "wikipedia_nba_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "TOR": {
+        "name": "Toronto Raptors",
+        "market": "toronto",
+        "channels": [
+          "TSN",
+          "Sportsnet",
+          "Sportsnet One"
+        ],
+        "sources": [
+          "wikipedia_nba_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "UTAH": {
+        "name": "Utah Jazz",
+        "market": "salt_lake_city",
+        "channels": [
+          "KJZZ"
+        ],
+        "sources": [
+          "wikipedia_nba_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "WSH": {
+        "name": "Washington Wizards",
+        "market": "washington",
+        "channels": [
+          "Monumental Sports Network"
+        ],
+        "sources": [
+          "wikipedia_nba_broadcasters"
+        ],
+        "confidence": "likely"
+      }
+    },
+    "nhl": {
+      "ANA": {
+        "name": "Anaheim Ducks",
+        "market": "los_angeles",
+        "channels": [
+          "KCOP",
+          "KTTV"
+        ],
+        "sources": [
+          "wikipedia_nhl_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "BOS": {
+        "name": "Boston Bruins",
+        "market": "boston",
+        "channels": [
+          "NESN",
+          "NESN 360"
+        ],
+        "sources": [
+          "wikipedia_nhl_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "BUF": {
+        "name": "Buffalo Sabres",
+        "market": "buffalo",
+        "channels": [
+          "MSG Western New York"
+        ],
+        "sources": [
+          "wikipedia_nhl_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "CAR": {
+        "name": "Carolina Hurricanes",
+        "market": "raleigh",
+        "channels": [
+          "Hurricanes Hockey Network",
+          "WRAL"
+        ],
+        "sources": [
+          "wikipedia_nhl_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "CBJ": {
+        "name": "Columbus Blue Jackets",
+        "market": "columbus",
+        "channels": [
+          "Blue Jackets Hockey Network"
+        ],
+        "sources": [
+          "wikipedia_nhl_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "CGY": {
+        "name": "Calgary Flames",
+        "market": "calgary",
+        "channels": [
+          "Sportsnet West",
+          "Sportsnet Flames"
+        ],
+        "sources": [
+          "wikipedia_nhl_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "CHI": {
+        "name": "Chicago Blackhawks",
+        "market": "chicago",
+        "channels": [
+          "Chicago Sports Network",
+          "KDMI"
+        ],
+        "sources": [
+          "wikipedia_nhl_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "COL": {
+        "name": "Colorado Avalanche",
+        "market": "denver",
+        "channels": [
+          "Altitude Sports",
+          "KTVD",
+          "KUSA"
+        ],
+        "sources": [
+          "wikipedia_nhl_broadcasters"
+        ],
+        "confidence": "verified"
+      },
+      "DAL": {
+        "name": "Dallas Stars",
+        "market": "dallas",
+        "channels": [
+          "KDFI",
+          "KDFW"
+        ],
+        "sources": [
+          "wikipedia_nhl_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "DET": {
+        "name": "Detroit Red Wings",
+        "market": "detroit",
+        "channels": [
+          "Detroit SportsNet"
+        ],
+        "sources": [
+          "wikipedia_nhl_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "EDM": {
+        "name": "Edmonton Oilers",
+        "market": "edmonton",
+        "channels": [
+          "Sportsnet West",
+          "Sportsnet Oilers"
+        ],
+        "sources": [
+          "wikipedia_nhl_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "FLA": {
+        "name": "Florida Panthers",
+        "market": "miami",
+        "channels": [
+          "WSFL"
+        ],
+        "sources": [
+          "wikipedia_nhl_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "LA": {
+        "name": "Los Angeles Kings",
+        "market": "los_angeles",
+        "channels": [
+          "Angels Broadcast Television"
+        ],
+        "sources": [
+          "wikipedia_nhl_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "MIN": {
+        "name": "Minnesota Wild",
+        "market": "minneapolis",
+        "channels": [
+          "KSTP",
+          "KSTC"
+        ],
+        "sources": [
+          "wikipedia_nhl_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "MTL": {
+        "name": "Montreal Canadiens",
+        "market": "montreal",
+        "channels": [
+          "TSN2"
+        ],
+        "sources": [
+          "wikipedia_nhl_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "NJ": {
+        "name": "New Jersey Devils",
+        "market": "new_york",
+        "channels": [
+          "MSG Sportsnet",
+          "MSG Network"
+        ],
+        "sources": [
+          "wikipedia_nhl_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "NSH": {
+        "name": "Nashville Predators",
+        "market": "nashville",
+        "channels": [
+          "WNPX",
+          "WVLT"
+        ],
+        "sources": [
+          "wikipedia_nhl_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "NYI": {
+        "name": "New York Islanders",
+        "market": "new_york",
+        "channels": [
+          "MSG Sportsnet",
+          "MSG 2",
+          "MSG Network"
+        ],
+        "sources": [
+          "wikipedia_nhl_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "NYR": {
+        "name": "New York Rangers",
+        "market": "new_york",
+        "channels": [
+          "MSG Network",
+          "MSG Sportsnet",
+          "MSG 2"
+        ],
+        "sources": [
+          "wikipedia_nhl_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "OTT": {
+        "name": "Ottawa Senators",
+        "market": "ottawa",
+        "channels": [
+          "TSN5"
+        ],
+        "sources": [
+          "wikipedia_nhl_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "PHI": {
+        "name": "Philadelphia Flyers",
+        "market": "philadelphia",
+        "channels": [
+          "NBC Sports Philadelphia"
+        ],
+        "sources": [
+          "wikipedia_nhl_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "PIT": {
+        "name": "Pittsburgh Penguins",
+        "market": "pittsburgh",
+        "channels": [
+          "SportsNet Pittsburgh"
+        ],
+        "sources": [
+          "wikipedia_nhl_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "SEA": {
+        "name": "Seattle Kraken",
+        "market": "seattle",
+        "channels": [
+          "Kraken Hockey Network",
+          "KGW"
+        ],
+        "sources": [
+          "wikipedia_nhl_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "SJ": {
+        "name": "San Jose Sharks",
+        "market": "san_francisco",
+        "channels": [
+          "NBC Sports California"
+        ],
+        "sources": [
+          "wikipedia_nhl_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "STL": {
+        "name": "St. Louis Blues",
+        "market": "st_louis",
+        "channels": [
+          "Matrix Midwest",
+          "KMOV"
+        ],
+        "sources": [
+          "wikipedia_nhl_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "TB": {
+        "name": "Tampa Bay Lightning",
+        "market": "tampa",
+        "channels": [
+          "WXPX",
+          "WRBW"
+        ],
+        "sources": [
+          "wikipedia_nhl_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "TOR": {
+        "name": "Toronto Maple Leafs",
+        "market": "toronto",
+        "channels": [
+          "TSN4"
+        ],
+        "sources": [
+          "wikipedia_nhl_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "UTAH": {
+        "name": "Utah Mammoth",
+        "market": "salt_lake_city",
+        "channels": [
+          "KUPX",
+          "KASW"
+        ],
+        "sources": [
+          "wikipedia_nhl_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "VAN": {
+        "name": "Vancouver Canucks",
+        "market": "vancouver",
+        "channels": [
+          "Sportsnet Pacific"
+        ],
+        "sources": [
+          "wikipedia_nhl_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "VGK": {
+        "name": "Vegas Golden Knights",
+        "market": "las_vegas",
+        "channels": [
+          "KMCC",
+          "KNSN"
+        ],
+        "sources": [
+          "wikipedia_nhl_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "WPG": {
+        "name": "Winnipeg Jets",
+        "market": "winnipeg",
+        "channels": [
+          "TSN3"
+        ],
+        "sources": [
+          "wikipedia_nhl_broadcasters"
+        ],
+        "confidence": "likely"
+      },
+      "WSH": {
+        "name": "Washington Capitals",
+        "market": "washington",
+        "channels": [
+          "Monumental Sports Network"
+        ],
+        "sources": [
+          "wikipedia_nhl_broadcasters"
+        ],
+        "confidence": "likely"
+      }
+    },
+    "nfl": {
+      "ARI": {
+        "name": "Arizona Cardinals",
+        "market": "phoenix",
+        "channels": [],
+        "networks": [
+          "FOX"
+        ],
+        "sources": [
+          "wikipedia_fox_affiliates"
+        ],
+        "confidence": "likely",
+        "notes": "NFC: Sunday afternoon games mostly air on FOX; the channel is that network's affiliate in the active market"
+      },
+      "ATL": {
+        "name": "Atlanta Falcons",
+        "market": "atlanta",
+        "channels": [],
+        "networks": [
+          "FOX"
+        ],
+        "sources": [
+          "wikipedia_fox_affiliates"
+        ],
+        "confidence": "likely",
+        "notes": "NFC: Sunday afternoon games mostly air on FOX; the channel is that network's affiliate in the active market"
+      },
+      "BAL": {
+        "name": "Baltimore Ravens",
+        "market": "baltimore",
+        "channels": [],
+        "networks": [
+          "CBS"
+        ],
+        "sources": [
+          "wikipedia_cbs_affiliates"
+        ],
+        "confidence": "likely",
+        "notes": "AFC: Sunday afternoon games mostly air on CBS; the channel is that network's affiliate in the active market"
+      },
+      "BUF": {
+        "name": "Buffalo Bills",
+        "market": "buffalo",
+        "channels": [],
+        "networks": [
+          "CBS"
+        ],
+        "sources": [
+          "wikipedia_cbs_affiliates"
+        ],
+        "confidence": "likely",
+        "notes": "AFC: Sunday afternoon games mostly air on CBS; the channel is that network's affiliate in the active market"
+      },
+      "CAR": {
+        "name": "Carolina Panthers",
+        "market": "charlotte",
+        "channels": [],
+        "networks": [
+          "FOX"
+        ],
+        "sources": [
+          "wikipedia_fox_affiliates"
+        ],
+        "confidence": "likely",
+        "notes": "NFC: Sunday afternoon games mostly air on FOX; the channel is that network's affiliate in the active market"
+      },
+      "CHI": {
+        "name": "Chicago Bears",
+        "market": "chicago",
+        "channels": [],
+        "networks": [
+          "FOX"
+        ],
+        "sources": [
+          "wikipedia_fox_affiliates"
+        ],
+        "confidence": "likely",
+        "notes": "NFC: Sunday afternoon games mostly air on FOX; the channel is that network's affiliate in the active market"
+      },
+      "CIN": {
+        "name": "Cincinnati Bengals",
+        "market": "cincinnati",
+        "channels": [],
+        "networks": [
+          "CBS"
+        ],
+        "sources": [
+          "wikipedia_cbs_affiliates"
+        ],
+        "confidence": "likely",
+        "notes": "AFC: Sunday afternoon games mostly air on CBS; the channel is that network's affiliate in the active market"
+      },
+      "CLE": {
+        "name": "Cleveland Browns",
+        "market": "cleveland",
+        "channels": [],
+        "networks": [
+          "CBS"
+        ],
+        "sources": [
+          "wikipedia_cbs_affiliates"
+        ],
+        "confidence": "likely",
+        "notes": "AFC: Sunday afternoon games mostly air on CBS; the channel is that network's affiliate in the active market"
+      },
+      "DAL": {
+        "name": "Dallas Cowboys",
+        "market": "dallas",
+        "channels": [],
+        "networks": [
+          "FOX"
+        ],
+        "sources": [
+          "wikipedia_fox_affiliates"
+        ],
+        "confidence": "likely",
+        "notes": "NFC: Sunday afternoon games mostly air on FOX; the channel is that network's affiliate in the active market"
+      },
+      "DEN": {
+        "name": "Denver Broncos",
+        "market": "denver",
+        "channels": [],
+        "networks": [
+          "CBS"
+        ],
+        "sources": [
+          "wikipedia_cbs_affiliates"
+        ],
+        "confidence": "verified",
+        "notes": "AFC: Sunday afternoon games mostly air on CBS; the channel is that network's affiliate in the active market"
+      },
+      "DET": {
+        "name": "Detroit Lions",
+        "market": "detroit",
+        "channels": [],
+        "networks": [
+          "FOX"
+        ],
+        "sources": [
+          "wikipedia_fox_affiliates"
+        ],
+        "confidence": "likely",
+        "notes": "NFC: Sunday afternoon games mostly air on FOX; the channel is that network's affiliate in the active market"
+      },
+      "GB": {
+        "name": "Green Bay Packers",
+        "market": "green_bay",
+        "channels": [],
+        "networks": [
+          "FOX"
+        ],
+        "sources": [
+          "wikipedia_fox_affiliates"
+        ],
+        "confidence": "likely",
+        "notes": "NFC: Sunday afternoon games mostly air on FOX; the channel is that network's affiliate in the active market"
+      },
+      "HOU": {
+        "name": "Houston Texans",
+        "market": "houston",
+        "channels": [],
+        "networks": [
+          "CBS"
+        ],
+        "sources": [
+          "wikipedia_cbs_affiliates"
+        ],
+        "confidence": "likely",
+        "notes": "AFC: Sunday afternoon games mostly air on CBS; the channel is that network's affiliate in the active market"
+      },
+      "IND": {
+        "name": "Indianapolis Colts",
+        "market": "indianapolis",
+        "channels": [],
+        "networks": [
+          "CBS"
+        ],
+        "sources": [
+          "wikipedia_cbs_affiliates"
+        ],
+        "confidence": "likely",
+        "notes": "AFC: Sunday afternoon games mostly air on CBS; the channel is that network's affiliate in the active market"
+      },
+      "JAX": {
+        "name": "Jacksonville Jaguars",
+        "market": "jacksonville",
+        "channels": [],
+        "networks": [
+          "CBS"
+        ],
+        "sources": [
+          "wikipedia_cbs_affiliates"
+        ],
+        "confidence": "likely",
+        "notes": "AFC: Sunday afternoon games mostly air on CBS; the channel is that network's affiliate in the active market"
+      },
+      "KC": {
+        "name": "Kansas City Chiefs",
+        "market": "kansas_city",
+        "channels": [],
+        "networks": [
+          "CBS"
+        ],
+        "sources": [
+          "wikipedia_cbs_affiliates"
+        ],
+        "confidence": "likely",
+        "notes": "AFC: Sunday afternoon games mostly air on CBS; the channel is that network's affiliate in the active market"
+      },
+      "LAC": {
+        "name": "Los Angeles Chargers",
+        "market": "los_angeles",
+        "channels": [],
+        "networks": [
+          "CBS"
+        ],
+        "sources": [
+          "wikipedia_cbs_affiliates"
+        ],
+        "confidence": "likely",
+        "notes": "AFC: Sunday afternoon games mostly air on CBS; the channel is that network's affiliate in the active market"
+      },
+      "LAR": {
+        "name": "Los Angeles Rams",
+        "market": "los_angeles",
+        "channels": [],
+        "networks": [
+          "FOX"
+        ],
+        "sources": [
+          "wikipedia_fox_affiliates"
+        ],
+        "confidence": "likely",
+        "notes": "NFC: Sunday afternoon games mostly air on FOX; the channel is that network's affiliate in the active market"
+      },
+      "LV": {
+        "name": "Las Vegas Raiders",
+        "market": "las_vegas",
+        "channels": [],
+        "networks": [
+          "CBS"
+        ],
+        "sources": [
+          "wikipedia_cbs_affiliates"
+        ],
+        "confidence": "likely",
+        "notes": "AFC: Sunday afternoon games mostly air on CBS; the channel is that network's affiliate in the active market"
+      },
+      "MIA": {
+        "name": "Miami Dolphins",
+        "market": "miami",
+        "channels": [],
+        "networks": [
+          "CBS"
+        ],
+        "sources": [
+          "wikipedia_cbs_affiliates"
+        ],
+        "confidence": "likely",
+        "notes": "AFC: Sunday afternoon games mostly air on CBS; the channel is that network's affiliate in the active market"
+      },
+      "MIN": {
+        "name": "Minnesota Vikings",
+        "market": "minneapolis",
+        "channels": [],
+        "networks": [
+          "FOX"
+        ],
+        "sources": [
+          "wikipedia_fox_affiliates"
+        ],
+        "confidence": "likely",
+        "notes": "NFC: Sunday afternoon games mostly air on FOX; the channel is that network's affiliate in the active market"
+      },
+      "NE": {
+        "name": "New England Patriots",
+        "market": "boston",
+        "channels": [],
+        "networks": [
+          "CBS"
+        ],
+        "sources": [
+          "wikipedia_cbs_affiliates"
+        ],
+        "confidence": "likely",
+        "notes": "AFC: Sunday afternoon games mostly air on CBS; the channel is that network's affiliate in the active market"
+      },
+      "NO": {
+        "name": "New Orleans Saints",
+        "market": "new_orleans",
+        "channels": [],
+        "networks": [
+          "FOX"
+        ],
+        "sources": [
+          "wikipedia_fox_affiliates"
+        ],
+        "confidence": "likely",
+        "notes": "NFC: Sunday afternoon games mostly air on FOX; the channel is that network's affiliate in the active market"
+      },
+      "NYG": {
+        "name": "New York Giants",
+        "market": "new_york",
+        "channels": [],
+        "networks": [
+          "FOX"
+        ],
+        "sources": [
+          "wikipedia_fox_affiliates"
+        ],
+        "confidence": "likely",
+        "notes": "NFC: Sunday afternoon games mostly air on FOX; the channel is that network's affiliate in the active market"
+      },
+      "NYJ": {
+        "name": "New York Jets",
+        "market": "new_york",
+        "channels": [],
+        "networks": [
+          "CBS"
+        ],
+        "sources": [
+          "wikipedia_cbs_affiliates"
+        ],
+        "confidence": "likely",
+        "notes": "AFC: Sunday afternoon games mostly air on CBS; the channel is that network's affiliate in the active market"
+      },
+      "PHI": {
+        "name": "Philadelphia Eagles",
+        "market": "philadelphia",
+        "channels": [],
+        "networks": [
+          "FOX"
+        ],
+        "sources": [
+          "wikipedia_fox_affiliates"
+        ],
+        "confidence": "likely",
+        "notes": "NFC: Sunday afternoon games mostly air on FOX; the channel is that network's affiliate in the active market"
+      },
+      "PIT": {
+        "name": "Pittsburgh Steelers",
+        "market": "pittsburgh",
+        "channels": [],
+        "networks": [
+          "CBS"
+        ],
+        "sources": [
+          "wikipedia_cbs_affiliates"
+        ],
+        "confidence": "likely",
+        "notes": "AFC: Sunday afternoon games mostly air on CBS; the channel is that network's affiliate in the active market"
+      },
+      "SEA": {
+        "name": "Seattle Seahawks",
+        "market": "seattle",
+        "channels": [],
+        "networks": [
+          "FOX"
+        ],
+        "sources": [
+          "wikipedia_fox_affiliates"
+        ],
+        "confidence": "likely",
+        "notes": "NFC: Sunday afternoon games mostly air on FOX; the channel is that network's affiliate in the active market"
+      },
+      "SF": {
+        "name": "San Francisco 49ers",
+        "market": "san_francisco",
+        "channels": [],
+        "networks": [
+          "FOX"
+        ],
+        "sources": [
+          "wikipedia_fox_affiliates"
+        ],
+        "confidence": "likely",
+        "notes": "NFC: Sunday afternoon games mostly air on FOX; the channel is that network's affiliate in the active market"
+      },
+      "TB": {
+        "name": "Tampa Bay Buccaneers",
+        "market": "tampa",
+        "channels": [],
+        "networks": [
+          "FOX"
+        ],
+        "sources": [
+          "wikipedia_fox_affiliates"
+        ],
+        "confidence": "likely",
+        "notes": "NFC: Sunday afternoon games mostly air on FOX; the channel is that network's affiliate in the active market"
+      },
+      "TEN": {
+        "name": "Tennessee Titans",
+        "market": "nashville",
+        "channels": [],
+        "networks": [
+          "CBS"
+        ],
+        "sources": [
+          "wikipedia_cbs_affiliates"
+        ],
+        "confidence": "likely",
+        "notes": "AFC: Sunday afternoon games mostly air on CBS; the channel is that network's affiliate in the active market"
+      },
+      "WSH": {
+        "name": "Washington Commanders",
+        "market": "washington",
+        "channels": [],
+        "networks": [
+          "FOX"
+        ],
+        "sources": [
+          "wikipedia_fox_affiliates"
+        ],
+        "confidence": "likely",
+        "notes": "NFC: Sunday afternoon games mostly air on FOX; the channel is that network's affiliate in the active market"
+      }
+    }
+  }
+}
